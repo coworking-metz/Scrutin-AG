@@ -174,20 +174,24 @@ h1 {
 }
 
 @media screen and (min-width: 600px) {
-    [data-depouillement="false"] .candidats li:hover:after {
+    [data-depouillement="false"].candidats li:hover:after {
         background-color: white;
         color: black;
     }
 
-    [data-depouillement="false"] .candidats li:hover {
+    [data-depouillement="false"].candidats li:hover {
         background-color: var(--orange);
     }
 
-    .candidats li[data-checked="true"] {
-        background-color: green;
-    }
 }
+    .candidats li[data-checked="true"] {
+        background-color: green !important;
+    }
 
+.candidats li[data-checked="true"]:after {
+	background:#888 !important;
+    content: "Retirer" !important;
+}
 .candidats li[data-checked="true"] img {
     opacity: 1;
 }
